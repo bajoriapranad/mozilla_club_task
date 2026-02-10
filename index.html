@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mozilla Firefox Club | Event Registration</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">Mozilla Firefox Club VIT</div>
+  <nav>
+    <a href="#event">Event</a>
+    <a href="#register">Register</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Web Dev Bootcamp 2026</h1>
+  <p>Learn HTML, CSS & JavaScript from scratch</p>
+  <div class="countdown" id="countdown"></div>
+</section>
+
+<!-- EVENT DETAILS -->
+<section id="event">
+  <div class="event-box">
+    <h2>Event Details</h2>
+    <p><b>Date:</b> 20 March 2026</p>
+    <p><b>Venue:</b> SJT Auditorium, VIT Vellore</p>
+    <p><b>Mode:</b> Offline</p>
+    <p><b>Organized by:</b> Mozilla Firefox Club VIT</p>
+  </div>
+</section>
+
+<!-- REGISTRATION -->
+<section id="register">
+
+<form id="regForm">
+  <h2>Register Now</h2>
+
+  <!-- Progress Bar -->
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <div class="input-group">
+    <label>Name</label>
+    <input type="text" id="name">
+    <small>Error</small>
+  </div>
+
+  <div class="input-group">
+    <label>Email</label>
+    <input type="email" id="email">
+    <small>Error</small>
+  </div>
+
+  <div class="input-group">
+    <label>Registration Number</label>
+    <input type="text" id="regno">
+    <small>Error</small>
+  </div>
+
+  <div class="input-group">
+    <label>Year</label>
+    <select id="year">
+      <option value="">Select</option>
+      <option>1st Year</option>
+      <option>2nd Year</option>
+      <option>3rd Year</option>
+      <option>4th Year</option>
+    </select>
+    <small>Error</small>
+  </div>
+
+  <button type="submit">Submit</button>
+
+  <p class="success" id="successMsg"></p>
+
+</form>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: firefoxclub@vit.ac.in</p>
+  <p>Instagram: @mozilla_vit</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Mozilla Firefox Club VIT</p>
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
